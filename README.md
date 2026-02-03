@@ -1,5 +1,11 @@
 **Master README — EXP3 Experiments**
 
+<img width="1680" height="1050" alt="Screenshot 2026-02-03 at 10 13 40" src="https://github.com/user-attachments/assets/acb9ca95-bd07-4b0b-9cf1-56489c2dd750" />
+<img width="1680" height="1050" alt="Screenshot 2026-02-03 at 10 50 41" src="https://github.com/user-attachments/assets/9604a166-b989-4b3c-8238-b8848c1315f9" />
+<img width="1680" height="1050" alt="Screenshot 2026-02-03 at 15 00 48" src="https://github.com/user-attachments/assets/491c3646-b93c-4ca9-aedb-b94bb34b7d11" />
+<img width="1680" height="1050" alt="Screenshot 2026-02-03 at 15 00 56" src="https://github.com/user-attachments/assets/dd3a924b-bcca-4f8e-b118-7a1411580e19" />
+
+
 This repository contains three separate experiment projects for comparison and evaluation. Each project is a small Vite + React app located in its respective folder.
 
 **Projects**
